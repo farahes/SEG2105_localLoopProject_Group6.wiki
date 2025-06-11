@@ -1,0 +1,10 @@
+# Welcome to the SEG2105_localLoopProject_Group6 Wiki!
+
+This wiki documents the architecture, development tasks, team contributions, and user features of the LocalLoop Android application.
+
+Use the left sidebar or the links below to explore:
+- [Project Overview](./Project-Overview)
+- [UML Diagrams](./UML-Diagrams)
+- [Features & User Roles](./User-Features)
+- [Team Contributions](./Team)
+- [Sprint Notes](./Sprint-Notes)
