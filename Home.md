@@ -2,7 +2,7 @@
 
 This wiki documents the architecture, development tasks, team contributions, and user features of the LocalLoop Android application.
 
-Use the left sidebar or the links below to explore:
+Use the right sidebar or the links below to explore:
 - [Project Overview](./Project-Overview)
 - [UML Diagrams](./UML-Diagrams)
 - [Features & User Roles](./User-Features)
