@@ -7,4 +7,4 @@ Use the right sidebar or the links below to explore:
 - [UML Diagrams](./UML-Diagrams)
 - [Features & User Roles](./User-Features)
 - [Team Contributions](./Team)
-- [Sprint Notes](./Sprint-Notes)
+- [Q&A](./Q&A)
