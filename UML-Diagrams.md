@@ -1,5 +1,3 @@
-# UML Diagrams
-
 This section includes the visual representation of the app's architecture and behavior.
 
 ### ✅ Class Diagram
