@@ -6,16 +6,8 @@ This section includes the visual representation of the app's architecture and be
 
 > 📎 [Deliverable 1 UML.pdf](https://github.com/farahes/SEG2105_localLoopProject_Group6/blob/main/UML/Deliverable%201%20UML.pdf)
 
-### ✅ Use Case Diagram
-> Describes user-system interactions for Admin, Organizer, and Participant.
-
-### Notes
-All diagrams are kept updated with major structural changes to the codebase. 
-
----------
----------
-
-## DELIVERABLE 2 CLASS DIAGRAM UMPLE CODE
+### ✅ Current UML Umple code
+_copy and paste into the code section [here](https://cruise.umple.org/umpleonline/)_
 
 ```java
 // ========== ABSTRACT BASES ==========
