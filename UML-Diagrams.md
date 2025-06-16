@@ -7,7 +7,7 @@ This section includes the visual representation of the app's architecture and be
 > 📎 [Deliverable 1 UML.pdf](https://github.com/farahes/SEG2105_localLoopProject_Group6/blob/main/UML/Deliverable%201%20UML.pdf)
 
 ### ✅ Current UML Umple code
-_copy and paste into the code section [here](https://cruise.umple.org/umpleonline/)_
+_copy and paste `the code below` into the code section in [Umple online](https://cruise.umple.org/umpleonline/)_
 
 ```java
 // ========== ABSTRACT BASES ==========
