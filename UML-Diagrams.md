@@ -9,6 +9,7 @@ This section includes the visual representation of the app's architecture and be
 <img 
 width="1182" 
 alt="no-attribute uml built with umple" 
+title="no-attribute uml built with umple" 
 src="https://github.com/user-attachments/assets/973aa6f5-6a3f-4ba8-9692-f529a72a58a4" />
 
 ---------------
