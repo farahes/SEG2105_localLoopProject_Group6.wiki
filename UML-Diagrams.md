@@ -11,8 +11,7 @@ width="1182"
 alt="no-attribute uml built with umple" 
 title="no-attribute uml built with umple" 
 src="https://github.com/user-attachments/assets/973aa6f5-6a3f-4ba8-9692-f529a72a58a4" />
-
----------------
+_no-attribute uml built with umple_
 
 ### ✅ Current UML Umple code
 
