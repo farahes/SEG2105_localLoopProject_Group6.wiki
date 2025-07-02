@@ -2,7 +2,7 @@ This section includes the visual representation of the app's architecture and be
 
 ### ✅ Class Diagram
 
-> 📎 [Deliverable 3 UML.pdf]
+> 📎 [Deliverable 3 UML.pdf](https://github.com/farahes/SEG2105_localLoopProject_Group6/blob/main/UML/Deliverable%203%20UML.pdf)
 
 > 📎 [Deliverable 2 UML.pdf](https://github.com/farahes/SEG2105_localLoopProject_Group6/blob/main/UML/Deliverable%202%20UML.pdf)
 
@@ -12,7 +12,7 @@ This section includes the visual representation of the app's architecture and be
 width="1182" 
 alt="no-attribute uml built with umple" 
 title="no-attribute uml built with umple" 
-src="https://github.com/user-attachments/assets/973aa6f5-6a3f-4ba8-9692-f529a72a58a4" />
+src="https://github.com/user-attachments/assets/ff941ba3-87b1-4a8b-a4fd-ca518b9d18b4" />
 _no-attribute uml built with umple (most recent)_
 
 ### ✅ Current UML Umple code
