@@ -2,6 +2,8 @@ This section includes the visual representation of the app's architecture and be
 
 ### ✅ Class Diagram
 
+> 📎 [Deliverable 3 UML.pdf]
+
 > 📎 [Deliverable 2 UML.pdf](https://github.com/farahes/SEG2105_localLoopProject_Group6/blob/main/UML/Deliverable%202%20UML.pdf)
 
 > 📎 [Deliverable 1 UML.pdf](https://github.com/farahes/SEG2105_localLoopProject_Group6/blob/main/UML/Deliverable%201%20UML.pdf)
@@ -11,14 +13,31 @@ width="1182"
 alt="no-attribute uml built with umple" 
 title="no-attribute uml built with umple" 
 src="https://github.com/user-attachments/assets/973aa6f5-6a3f-4ba8-9692-f529a72a58a4" />
-_no-attribute uml built with umple_
+_no-attribute uml built with umple (most recent)_
 
 ### ✅ Current UML Umple code
 
-_copy and paste `the code below` into the code section in [Umple online](https://cruise.umple.org/umpleonline/)_
+_copy and paste `the code below` into the code section on the left in [Umple online](https://cruise.umple.org/umpleonline/)_
 
 ```java
-// ========== ABSTRACT BASES ==========
+/// ==================
+// BEHAVIOR COMMENTS
+// ==================
+
+// ManageEventActivity handles both event creation and editing.
+// In edit mode, it uses a temporary reference to the existing Event object (`eventToEdit`).
+// This is not a true 1–1 ownership — it's just a transient link for editing, so we do NOT model it as a strong UML association.
+
+// The activity depends on OrganizerViewModel and CategoryViewModel to fetch and update event and category data,
+// but the ViewModels do not store a reference to the activity, so the relationships are one-sided.
+
+// OrganizerDashboardActivity launches ManageEventActivity for editing or creating events.
+// This is not a persistent relationship, just a usage dependency.
+
+// We only include meaningful fields like `organizerId`, `selectedCategoryId`, and `isEditMode` that represent
+//persistent state or logic. UI-specific components (EditTexts, Buttons, etc.) are intentionally excluded to keep
+//the diagram focused on structure and behavior, not layout.
+
 class AppCompatActivity {}
 
 // ========== MODELS ==========
@@ -117,6 +136,8 @@ class LoginService {
 }
 
 // ========== ACTIVITIES ==========
+
+// Dashboard Activities
 class AdminDashboardActivity {
   isA AppCompatActivity;
   // Activity holds one AdminViewModel
@@ -133,10 +154,26 @@ class ParticipantDashboardActivity {
   1 -- 1 ParticipantViewModel;
 }
 
+// ------------
+
 class ManageCategoriesActivity {
   isA AppCompatActivity;
   1 -- 1 CategoryViewModel;
 }
+
+class ManageEventActivity {
+  isA AppCompatActivity;
+  boolean isEditMode;
+  Event eventToEdit; 
+  // eventToEdit is a temporary reference, not a persistent ownership
+  String organizerId;
+  String selectedCategoryId;
+  List<Category> categoryList;
+  1 -- 1 OrganizerViewModel;
+  1 -- 1 CategoryViewModel;
+}
+
+// ------------
 
 class CreateAccountActivity {
   isA AppCompatActivity;
