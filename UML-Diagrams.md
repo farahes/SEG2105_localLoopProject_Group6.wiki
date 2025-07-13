@@ -166,7 +166,7 @@ class AdminDashboardActivity {
 class OrganizerDashboardActivity {
   isA AppCompatActivity;
   1 -- 1 OrganizerViewModel;
-  1 -- 1 RegistrationViewModel; // <-- ADDED
+  1 -- 1 RegistrationViewModel; 
 }
 
 class ParticipantDashboardActivity {
