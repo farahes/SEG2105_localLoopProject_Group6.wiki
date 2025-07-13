@@ -2,6 +2,8 @@ This section includes the visual representation of the app's architecture and be
 
 ### ✅ Class Diagram
 
+> 📎 [Deliverable 4 UML.pdf](https://github.com/farahes/SEG2105_localLoopProject_Group6/blob/main/UML/Deliverable%204%20UML.pdf)
+
 > 📎 [Deliverable 3 UML.pdf](https://github.com/farahes/SEG2105_localLoopProject_Group6/blob/main/UML/Deliverable%203%20UML.pdf)
 
 > 📎 [Deliverable 2 UML.pdf](https://github.com/farahes/SEG2105_localLoopProject_Group6/blob/main/UML/Deliverable%202%20UML.pdf)
