@@ -12,7 +12,7 @@ This section includes the visual representation of the app's architecture and be
 width="1182" 
 alt="no-attribute uml built with umple" 
 title="no-attribute uml built with umple" 
-src="https://github.com/user-attachments/assets/ff941ba3-87b1-4a8b-a4fd-ca518b9d18b4" />
+src="https://github.com/user-attachments/assets/049960f1-e5de-40c9-b709-66d92c4e9deb" />
 _no-attribute uml built with umple (most recent)_
 
 ### ✅ Current UML Umple code
