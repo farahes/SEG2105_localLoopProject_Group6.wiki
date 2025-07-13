@@ -38,8 +38,6 @@ _copy and paste `the code below` into the code section on the left in [Umple onl
 //persistent state or logic. UI-specific components (EditTexts, Buttons, etc.) are intentionally excluded to keep
 //the diagram focused on structure and behavior, not layout.
 
-class AppCompatActivity {}
-
 // ========== MODELS ==========
 class Event {
   String eventId;
@@ -61,6 +59,18 @@ class Category {
   String description;
 }
 
+class Registration {
+  String registrationId;
+  String eventId;
+  String participantId;
+  String organizerId;
+  String status; // "pending", "approved", "rejected"
+  long timestamp;
+  // Each Registration refers to one Event and one ParticipantAccount
+  1 -- 1 Event;
+  1 -- 1 ParticipantAccount;
+}
+
 class RegistrationForm {
   String firstName;
   String lastName;
@@ -73,8 +83,7 @@ class RegistrationForm {
   String companyName;
 }
 
-// ========== ACCOUNTS ==========u
-
+// ========== ACCOUNTS ==========
 class UserAccount {
   String userID;
   String firstName;
@@ -107,17 +116,28 @@ class EventRepository {
   1 -- * Event;
 }
 
+class RegistrationRepository {
+  // Repository manages many Registrations
+  1 -- * Registration;
+}
+
 // ========== VIEWMODELS ==========
 class AdminViewModel {
-  // ViewModel uses exactly one EventRepository (to manage Events)
   DatabaseReference userRef;
   1 -- * UserAccount;
 }
 
 class OrganizerViewModel {
   EventRepository eventRepo;
-
   1 -- 1 EventRepository;
+}
+
+class RegistrationViewModel {
+  RegistrationRepository repository;
+  LiveData<List<Registration>> pendingRegistrations;
+  void loadPendingRegistrations(String organizerId);
+  LiveData<List<Registration>> getPendingRegistrations();
+  1 -- 1 RegistrationRepository;
 }
 
 class ParticipantViewModel {
@@ -130,31 +150,29 @@ class CategoryViewModel {
 
 // ========== SERVICES ==========
 class LoginService {
-  // Auth and user parsing
   FirebaseAuth mAuth;
   DatabaseReference usersRef;
 }
 
 // ========== ACTIVITIES ==========
 
-// Dashboard Activities
+class AppCompatActivity {}
+
 class AdminDashboardActivity {
   isA AppCompatActivity;
-  // Activity holds one AdminViewModel
   1 -- 1 AdminViewModel;
 }
 
 class OrganizerDashboardActivity {
   isA AppCompatActivity;
   1 -- 1 OrganizerViewModel;
+  1 -- 1 RegistrationViewModel; // <-- ADDED
 }
 
 class ParticipantDashboardActivity {
   isA AppCompatActivity;
   1 -- 1 ParticipantViewModel;
 }
-
-// ------------
 
 class ManageCategoriesActivity {
   isA AppCompatActivity;
@@ -165,15 +183,12 @@ class ManageEventActivity {
   isA AppCompatActivity;
   boolean isEditMode;
   Event eventToEdit; 
-  // eventToEdit is a temporary reference, not a persistent ownership
   String organizerId;
   String selectedCategoryId;
   List<Category> categoryList;
   1 -- 1 OrganizerViewModel;
   1 -- 1 CategoryViewModel;
 }
-
-// ------------
 
 class CreateAccountActivity {
   isA AppCompatActivity;
